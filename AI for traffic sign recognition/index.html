@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SignSight AI | Traffic Sign Recognition Platform</title>
+    <meta
+      name="description"
+      content="SignSight AI provides real-time traffic sign detection, classification, and analytics for ADAS and autonomous driving teams."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="#home"><span class="brand-dot" aria-hidden="true"></span> SignSight<span>.AI</span></a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="#home" class="active">Home</a>
+          <a href="#about">About</a>
+          <a href="#monitoring">Monitoring</a>
+          <a href="#process">Process</a>
+          <a href="#dashboard">Dashboard</a>
+          <a href="#references">References</a>
+        </nav>
+        <a class="btn btn-primary" href="#dashboard">Live Dashboard</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">DRIVING VISION INTELLIGENCE</p>
+            <h1>
+              Deep Learning for
+              <span>Traffic Sign</span>
+              Recognition
+            </h1>
+            <p>
+              Deploy computer vision models that detect and classify road signs in real time,
+              improving ADAS decisions, route safety, and autonomous vehicle perception.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#about">Explore Project</a>
+              <a class="btn btn-ghost" href="#process">See Workflow</a>
+            </div>
+            <div class="hero-kpis">
+              <article>
+                <h3>43+</h3>
+                <p>Sign classes recognized</p>
+              </article>
+              <article>
+                <h3>98.1%</h3>
+                <p>Classification accuracy (GTSRB)</p>
+              </article>
+              <article>
+                <h3>34 FPS</h3>
+                <p>Edge inference throughput</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="hero-card">
+            <div class="floating-chip top-chip">
+              <strong>Detection Event</strong>
+              <span>Stop sign detected at 28 m, confidence 0.99</span>
+            </div>
+            <div class="floating-chip bottom-chip">
+              <strong>Speed Sign Classification</strong>
+              <span>60 km/h sign recognized in 42 ms</span>
+            </div>
+
+            <div class="hero-media">
+              <img
+                src="assets/pro-hero-animated.svg"
+                alt="Road scene used for traffic sign recognition with AI"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container section-heading">
+          <h2>About</h2>
+          <p>
+            SignSight AI combines detection and classification models to identify regulatory,
+            warning, and informational road signs from camera streams in real driving conditions.
+          </p>
+        </div>
+
+        <div class="container feature-grid">
+          <article class="feature-card">
+            <h3>Real-Time Vision</h3>
+            <p>
+              Optimized inference pipelines process dashcam frames at low latency for immediate sign
+              awareness and onboard safety actions.
+            </p>
+          </article>
+          <article class="feature-card">
+            <h3>Robust Recognition</h3>
+            <p>
+              Models are trained for weather, blur, angle, and occlusion robustness to maintain
+              consistent recognition quality on urban and highway roads.
+            </p>
+          </article>
+          <article class="feature-card">
+            <h3>ADAS Integration</h3>
+            <p>
+              Detection outputs integrate with speed assist, lane guidance, and safety warning modules
+              to support human drivers and autonomous stacks.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="monitoring">
+        <div class="container section-heading">
+          <h2>Monitoring</h2>
+          <p>
+            Live monitoring tracks detection confidence, missed signs, false positives, and inference
+            latency across fleets and camera placements.
+          </p>
+        </div>
+
+        <div class="container monitor-grid">
+          <article class="monitor-card">
+            <img
+              src="assets/pro-monitor-edge.svg"
+              alt="Highway vehicle camera feed for traffic sign detection"
+            />
+            <div>
+              <h3>Edge Camera Stream</h3>
+              <p>Live detections from roadside and in-vehicle cameras with frame-level confidence.</p>
+            </div>
+          </article>
+
+          <article class="monitor-card">
+            <img
+              src="assets/pro-monitor-intersection.svg"
+              alt="Urban intersection with multiple traffic signs"
+            />
+            <div>
+              <h3>Intersection Analysis</h3>
+              <p>Monitors complex intersections to evaluate multi-sign scenarios and occlusion rates.</p>
+            </div>
+          </article>
+
+          <article class="monitor-card">
+            <img
+              src="assets/pro-monitor-night.svg"
+              alt="Night driving conditions for sign recognition evaluation"
+            />
+            <div>
+              <h3>Night + Weather Testing</h3>
+              <p>Evaluates performance under low-light, rain, and glare to ensure dependable operation.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="container impact-grid">
+          <div>
+            <h3>Operational Highlights</h3>
+            <ul>
+              <li>Real-time event stream from fleet cameras</li>
+              <li>Per-class precision and recall tracking</li>
+              <li>Missed critical-sign alerting workflow</li>
+            </ul>
+          </div>
+
+          <aside class="stats-panel">
+            <div>
+              <h3>99.1%</h3>
+              <p>Pipeline uptime</p>
+            </div>
+            <div>
+              <h3>42ms</h3>
+              <p>Average inference latency</p>
+            </div>
+            <div>
+              <h3>24/7</h3>
+              <p>Fleet monitoring coverage</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="process">
+        <div class="container section-heading">
+          <h2>Process</h2>
+          <p>
+            A reproducible MLOps pipeline ensures high-quality annotations, reliable model behavior,
+            and safe deployment updates for road environments.
+          </p>
+        </div>
+
+        <div class="container timeline">
+          <article class="info-card">
+            <h3>1. Data Collection</h3>
+            <p>
+              Dashcam and roadside footage are captured across city, highway, day/night, and adverse
+              weather scenarios to cover diverse sign appearances.
+            </p>
+          </article>
+          <article class="info-card">
+            <h3>2. Annotation + QA</h3>
+            <p>
+              Bounding boxes and sign classes are labeled with quality checks to reduce class noise
+              and improve downstream generalization.
+            </p>
+          </article>
+          <article class="info-card">
+            <h3>3. Detection + Classification</h3>
+            <p>
+              Detector and classifier networks are trained, tuned, and validated on GTSRB and custom
+              field data for robust recognition.
+            </p>
+          </article>
+          <article class="info-card">
+            <h3>4. Edge Deployment + Monitoring</h3>
+            <p>
+              Quantized models run on edge hardware, with live monitoring for drift, false positives,
+              and retraining triggers.
+            </p>
+          </article>
+        </div>
+
+        <div class="container chart-panel">
+          <div>
+            <h3>Accuracy Trend</h3>
+            <p>Validation accuracy progression across model versions.</p>
+            <svg viewBox="0 0 520 220" role="img" aria-label="Line chart showing model performance trend">
+              <polyline
+                points="10,182 90,166 170,148 250,126 330,110 410,84 510,58"
+                fill="none"
+                stroke="#19e4c6"
+                stroke-width="5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              ></polyline>
+              <g fill="#9ff7ea">
+                <circle cx="10" cy="182" r="6"></circle>
+                <circle cx="90" cy="166" r="6"></circle>
+                <circle cx="170" cy="148" r="6"></circle>
+                <circle cx="250" cy="126" r="6"></circle>
+                <circle cx="330" cy="110" r="6"></circle>
+                <circle cx="410" cy="84" r="6"></circle>
+                <circle cx="510" cy="58" r="6"></circle>
+              </g>
+            </svg>
+          </div>
+
+          <div class="bar-chart" aria-label="Bar chart of issue categories">
+            <h3>Sign Class Distribution</h3>
+            <p>Detections by major class group over the last 30 days.</p>
+            <div class="bar" style="--value: 91%"><span>Regulatory Signs</span><strong>91</strong></div>
+            <div class="bar" style="--value: 77%"><span>Warning Signs</span><strong>77</strong></div>
+            <div class="bar" style="--value: 63%"><span>Speed Limits</span><strong>63</strong></div>
+            <div class="bar" style="--value: 46%"><span>Informational</span><strong>46</strong></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="dashboard">
+        <div class="container section-heading">
+          <h2>Dashboard</h2>
+          <p>
+            Operations dashboard combines live driving metrics, model quality indicators, and safety
+            incident summaries.
+          </p>
+        </div>
+
+        <div class="container dashboard-grid">
+          <article class="dashboard-card">
+            <h3>Detection Accuracy</h3>
+            <p class="value">98.1% <span>Excellent</span></p>
+            <p class="meta">Up 1.2% from previous release</p>
+          </article>
+
+          <article class="dashboard-card">
+            <h3>Inference Latency</h3>
+            <p class="value">42ms <span>Low</span></p>
+            <p class="meta">Edge-optimized deployment profile</p>
+          </article>
+
+          <article class="dashboard-card">
+            <h3>False Positive Rate</h3>
+            <p class="value">1.9% <span>Controlled</span></p>
+            <p class="meta">Reduced via hard-negative tuning</p>
+          </article>
+
+          <article class="dashboard-card">
+            <h3>Critical Signs Missed</h3>
+            <p class="value">0.7% <span>Low</span></p>
+            <p class="meta">Stop and yield classes prioritized</p>
+          </article>
+        </div>
+
+        <div class="container impact-grid">
+          <div>
+            <h3>Intervention Insights</h3>
+            <p>
+              Model insights guide data collection priorities, camera placement strategies, and ADAS
+              policy updates to reduce safety-critical misses.
+            </p>
+            <ul>
+              <li>Auto-flag low-confidence sign classes for retraining</li>
+              <li>Compare route-level safety risk by sign visibility</li>
+              <li>Export compliance evidence for validation teams</li>
+            </ul>
+          </div>
+
+          <aside class="stats-panel">
+            <div>
+              <h3>43+</h3>
+              <p>Recognized traffic sign classes</p>
+            </div>
+            <div>
+              <h3>12M</h3>
+              <p>Labeled frames in training corpus</p>
+            </div>
+            <div>
+              <h3>24/7</h3>
+              <p>Production inference availability</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="references">
+        <div class="container section-heading">
+          <h2>References</h2>
+          <p>
+            Core datasets, model families, and evaluation standards used for traffic sign recognition
+            development.
+          </p>
+        </div>
+
+        <div class="container references-grid">
+          <article class="reference-card">
+            <h3>Datasets</h3>
+            <ul>
+              <li>German Traffic Sign Recognition Benchmark (GTSRB)</li>
+              <li>Belgian Traffic Sign Classification Dataset (BTSC)</li>
+              <li>Mapillary Traffic Sign Dataset</li>
+            </ul>
+          </article>
+          <article class="reference-card">
+            <h3>Modeling Stack</h3>
+            <ul>
+              <li>YOLOv8/YOLOv11 for object detection</li>
+              <li>CNN/ViT classifiers for sign categorization</li>
+              <li>ONNX + TensorRT for edge optimization</li>
+            </ul>
+          </article>
+          <article class="reference-card">
+            <h3>Evaluation Metrics</h3>
+            <ul>
+              <li>mAP@0.5 and mAP@0.5:0.95</li>
+              <li>Per-class precision and recall</li>
+              <li>Latency and throughput on target hardware</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="container cta-band" id="contact">
+          <div>
+            <h3>Ready to deploy SignSight.AI for your ADAS stack?</h3>
+            <p>
+              Get a deployment plan with dataset audit, edge benchmark profiling, and phased on-road
+              validation recommendations.
+            </p>
+          </div>
+          <a class="btn btn-primary" href="mailto:hello@signsight.ai">Request Demo</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <p>Copyright 2026 SignSight.AI. Traffic Sign Recognition Platform.</p>
+        <a class="btn btn-ghost" href="#home">Back to top</a>
+      </div>
+    </footer>
+  </body>
+</html>

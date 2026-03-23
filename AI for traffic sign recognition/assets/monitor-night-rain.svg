@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" aria-label="Night and rain traffic sign test">
+  <rect width="900" height="500" fill="#091a31"/>
+  <g opacity="0.25" stroke="#8fc9ff" stroke-width="2">
+    <line x1="70" y1="0" x2="10" y2="500"/>
+    <line x1="150" y1="0" x2="90" y2="500"/>
+    <line x1="230" y1="0" x2="170" y2="500"/>
+    <line x1="310" y1="0" x2="250" y2="500"/>
+    <line x1="390" y1="0" x2="330" y2="500"/>
+    <line x1="470" y1="0" x2="410" y2="500"/>
+    <line x1="550" y1="0" x2="490" y2="500"/>
+    <line x1="630" y1="0" x2="570" y2="500"/>
+    <line x1="710" y1="0" x2="650" y2="500"/>
+    <line x1="790" y1="0" x2="730" y2="500"/>
+    <line x1="870" y1="0" x2="810" y2="500"/>
+  </g>
+  <rect x="0" y="280" width="900" height="220" fill="#1d2a3a"/>
+  <rect x="160" y="150" width="120" height="120" rx="60" fill="#fff" stroke="#e93f3f" stroke-width="12"/>
+  <text x="220" y="225" text-anchor="middle" fill="#1e2a3d" font-size="40" font-family="Arial, sans-serif" font-weight="700">80</text>
+  <rect x="530" y="125" width="170" height="170" transform="rotate(45 615 210)" fill="#ffd23c" stroke="#fff" stroke-width="10"/>
+  <text x="615" y="228" text-anchor="middle" fill="#1e2a3d" font-size="42" font-family="Arial, sans-serif" font-weight="700">!</text>
+  <rect x="70" y="380" width="500" height="76" rx="14" fill="#ecf6ff" opacity="0.94"/>
+  <text x="96" y="425" fill="#19406c" font-size="28" font-family="Arial, sans-serif">Night and rain robustness testing</text>
+</svg>

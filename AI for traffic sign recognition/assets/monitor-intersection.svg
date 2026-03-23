@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" aria-label="Intersection sign analysis">
+  <rect width="900" height="500" fill="#0d3052"/>
+  <rect x="0" y="250" width="900" height="250" fill="#1b2836"/>
+  <rect x="380" y="0" width="140" height="500" fill="#283546"/>
+  <rect x="0" y="210" width="900" height="80" fill="#2a394b"/>
+  <rect x="430" y="30" width="40" height="440" fill="#ffd44d" opacity="0.8"/>
+  <circle cx="170" cy="150" r="50" fill="#ffffff" stroke="#e63a3a" stroke-width="12"/>
+  <text x="170" y="165" text-anchor="middle" fill="#1e2a3d" font-size="34" font-family="Arial, sans-serif" font-weight="700">50</text>
+  <polygon points="690,95 740,145 740,215 690,265 620,265 570,215 570,145 620,95" fill="#d5333c" stroke="#ffffff" stroke-width="10"/>
+  <text x="655" y="190" text-anchor="middle" fill="#fff" font-size="35" font-family="Arial, sans-serif" font-weight="700">STOP</text>
+  <rect x="60" y="370" width="420" height="78" rx="14" fill="#ebf5ff"/>
+  <text x="84" y="417" fill="#1a406b" font-size="28" font-family="Arial, sans-serif">Multi-sign intersection analysis</text>
+</svg>

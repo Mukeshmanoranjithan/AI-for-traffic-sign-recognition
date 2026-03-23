@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" aria-label="Edge camera stream visualization">
+  <rect width="900" height="500" fill="#0b2f53"/>
+  <rect x="40" y="40" width="820" height="420" rx="20" fill="#123e67" stroke="#37d8ff" stroke-width="4"/>
+  <rect x="80" y="85" width="740" height="300" fill="#1a3a55"/>
+  <rect x="120" y="120" width="170" height="120" rx="8" fill="none" stroke="#1de7c8" stroke-width="6"/>
+  <text x="124" y="270" fill="#b9edff" font-size="26" font-family="Arial, sans-serif">Speed Limit (0.98)</text>
+  <rect x="420" y="140" width="190" height="140" rx="8" fill="none" stroke="#ffd44d" stroke-width="6"/>
+  <text x="424" y="312" fill="#b9edff" font-size="26" font-family="Arial, sans-serif">Warning Sign (0.95)</text>
+  <text x="82" y="430" fill="#d3efff" font-size="24" font-family="Arial, sans-serif">Live edge camera detection stream</text>
+</svg>
